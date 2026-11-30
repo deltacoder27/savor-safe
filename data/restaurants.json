@@ -1,0 +1,110 @@
+[
+  {
+    "id": "cava-barranca-irvine", "name": "CAVA", "address": "3972 Barranca Pkwy, Irvine, CA 92606", "latitude": 33.68405, "longitude": -117.81089, "coordinates_source_url": "https://www.ochealthinfo.com/sites/healthcare/files/2023-02/Food%20web%20020623_1.pdf", "source_url": "https://cava.com/locations", "last_verified": "2026-11-21",
+    "menu_items": [],
+    "build_your_own": [
+      {"group": "Protein choices", "options": [
+        {"name": "Grilled Chicken", "ingredients": ["chicken"], "screened_restrictions": ["chicken", "pork"], "ingredients_complete": false, "allergens": [], "allergens_complete": true, "source_url": "https://assets.ctfassets.net/kugm9fp9ib18/7KrOGNUFZjBddOWezWLWwm/a20b10d71b9b0496f96b8e38bd8e0211/CAVA-REC-GID-0326-AllergReg.pdf"},
+        {"name": "Harissa Honey Chicken", "ingredients": ["chicken", "honey"], "screened_restrictions": ["chicken", "pork"], "ingredients_complete": false, "allergens": [], "allergens_complete": true, "source_url": "https://assets.ctfassets.net/kugm9fp9ib18/7KrOGNUFZjBddOWezWLWwm/a20b10d71b9b0496f96b8e38bd8e0211/CAVA-REC-GID-0326-AllergReg.pdf"},
+        {"name": "Falafel", "ingredients": ["falafel", "wheat", "soy"], "screened_restrictions": ["chicken", "pork"], "ingredients_complete": false, "allergens": ["wheat", "soy"], "allergens_complete": true, "source_url": "https://assets.ctfassets.net/kugm9fp9ib18/7KrOGNUFZjBddOWezWLWwm/a20b10d71b9b0496f96b8e38bd8e0211/CAVA-REC-GID-0326-AllergReg.pdf"},
+        {"name": "Braised Lamb", "ingredients": ["lamb"], "screened_restrictions": ["chicken", "pork"], "ingredients_complete": false, "allergens": [], "allergens_complete": true, "source_url": "https://assets.ctfassets.net/kugm9fp9ib18/7KrOGNUFZjBddOWezWLWwm/a20b10d71b9b0496f96b8e38bd8e0211/CAVA-REC-GID-0326-AllergReg.pdf"},
+        {"name": "Grilled Steak", "ingredients": ["beef"], "screened_restrictions": ["chicken", "pork"], "ingredients_complete": false, "allergens": [], "allergens_complete": true, "source_url": "https://assets.ctfassets.net/kugm9fp9ib18/7KrOGNUFZjBddOWezWLWwm/a20b10d71b9b0496f96b8e38bd8e0211/CAVA-REC-GID-0326-AllergReg.pdf"},
+        {"name": "Roasted Vegetables", "ingredients": ["vegetables"], "screened_restrictions": ["chicken", "pork"], "ingredients_complete": false, "allergens": [], "allergens_complete": true, "source_url": "https://assets.ctfassets.net/kugm9fp9ib18/7KrOGNUFZjBddOWezWLWwm/a20b10d71b9b0496f96b8e38bd8e0211/CAVA-REC-GID-0326-AllergReg.pdf"},
+        {"name": "Spicy Lamb Meatballs", "ingredients": ["lamb"], "screened_restrictions": ["chicken", "pork"], "ingredients_complete": false, "allergens": [], "allergens_complete": true, "source_url": "https://assets.ctfassets.net/kugm9fp9ib18/7KrOGNUFZjBddOWezWLWwm/a20b10d71b9b0496f96b8e38bd8e0211/CAVA-REC-GID-0326-AllergReg.pdf"}
+      ]},
+      {"group": "Bases", "options": [
+        {"name": "Brown Rice", "ingredients": ["brown rice"], "screened_restrictions": ["chicken", "pork"], "ingredients_complete": false, "allergens": [], "allergens_complete": true, "source_url": "https://assets.ctfassets.net/kugm9fp9ib18/7KrOGNUFZjBddOWezWLWwm/a20b10d71b9b0496f96b8e38bd8e0211/CAVA-REC-GID-0326-AllergReg.pdf"},
+        {"name": "Saffron Basmati Rice", "ingredients": ["rice"], "screened_restrictions": ["chicken", "pork"], "ingredients_complete": false, "allergens": [], "allergens_complete": true, "source_url": "https://assets.ctfassets.net/kugm9fp9ib18/7KrOGNUFZjBddOWezWLWwm/a20b10d71b9b0496f96b8e38bd8e0211/CAVA-REC-GID-0326-AllergReg.pdf"},
+        {"name": "Black Lentils", "ingredients": ["lentils"], "screened_restrictions": ["chicken", "pork"], "ingredients_complete": false, "allergens": [], "allergens_complete": true, "source_url": "https://assets.ctfassets.net/kugm9fp9ib18/7KrOGNUFZjBddOWezWLWwm/a20b10d71b9b0496f96b8e38bd8e0211/CAVA-REC-GID-0326-AllergReg.pdf"},
+        {"name": "Super Greens", "ingredients": ["greens"], "screened_restrictions": ["chicken", "pork"], "ingredients_complete": false, "allergens": [], "allergens_complete": true, "source_url": "https://assets.ctfassets.net/kugm9fp9ib18/7KrOGNUFZjBddOWezWLWwm/a20b10d71b9b0496f96b8e38bd8e0211/CAVA-REC-GID-0326-AllergReg.pdf"}
+      ]},
+      {"group": "Toppings and dips", "options": [
+        {"name": "Tzatziki", "ingredients": ["yogurt"], "screened_restrictions": ["chicken", "pork"], "ingredients_complete": false, "allergens": ["milk"], "allergens_complete": true, "source_url": "https://assets.ctfassets.net/kugm9fp9ib18/7KrOGNUFZjBddOWezWLWwm/a20b10d71b9b0496f96b8e38bd8e0211/CAVA-REC-GID-0326-AllergReg.pdf"},
+        {"name": "Hummus", "ingredients": ["hummus", "sesame"], "screened_restrictions": ["chicken", "pork"], "ingredients_complete": false, "allergens": ["sesame"], "allergens_complete": true, "source_url": "https://assets.ctfassets.net/kugm9fp9ib18/7KrOGNUFZjBddOWezWLWwm/a20b10d71b9b0496f96b8e38bd8e0211/CAVA-REC-GID-0326-AllergReg.pdf"},
+        {"name": "Crazy Feta", "ingredients": ["feta", "milk"], "screened_restrictions": ["chicken", "pork"], "ingredients_complete": false, "allergens": ["milk"], "allergens_complete": true, "source_url": "https://assets.ctfassets.net/kugm9fp9ib18/7KrOGNUFZjBddOWezWLWwm/a20b10d71b9b0496f96b8e38bd8e0211/CAVA-REC-GID-0326-AllergReg.pdf"},
+        {"name": "Red Pepper Hummus", "ingredients": ["hummus", "sesame"], "screened_restrictions": ["chicken", "pork"], "ingredients_complete": false, "allergens": ["sesame"], "allergens_complete": true, "source_url": "https://assets.ctfassets.net/kugm9fp9ib18/7KrOGNUFZjBddOWezWLWwm/a20b10d71b9b0496f96b8e38bd8e0211/CAVA-REC-GID-0326-AllergReg.pdf"},
+        {"name": "Pita Crisps", "ingredients": ["wheat", "soy"], "screened_restrictions": ["chicken", "pork"], "ingredients_complete": false, "allergens": ["wheat", "soy"], "allergens_complete": true, "source_url": "https://assets.ctfassets.net/kugm9fp9ib18/7KrOGNUFZjBddOWezWLWwm/a20b10d71b9b0496f96b8e38bd8e0211/CAVA-REC-GID-0326-AllergReg.pdf"},
+        {"name": "Tomato + Cucumber", "ingredients": ["tomato", "cucumber"], "screened_restrictions": ["chicken", "pork"], "ingredients_complete": false, "allergens": [], "allergens_complete": true, "source_url": "https://assets.ctfassets.net/kugm9fp9ib18/7KrOGNUFZjBddOWezWLWwm/a20b10d71b9b0496f96b8e38bd8e0211/CAVA-REC-GID-0326-AllergReg.pdf"}
+      ]}
+    ],
+    "allergy_note": "The current published allergen guide lists ingredient allergens, but CAVA says shared preparation areas and substitutions mean it cannot guarantee menu items are allergen-free. Full recipes are not provided for every component."
+  },
+  {
+    "id": "mendocino-uc-irvine", "name": "Mendocino Farms (UC Irvine)", "address": "4175 Campus Dr, Irvine, CA 92612", "latitude": 33.64774, "longitude": -117.83587, "coordinates_source_url": "https://www.ochealthinfo.com/sites/healthcare/files/2024-06/Food%20Establishments.pdf", "source_url": "https://www.mendocinofarms.com/location-directory/orange-county/4175-campus-dr-irvine-ca-92612", "last_verified": "2026-11-21",
+    "menu_items": [
+      {"name": "Vegan Banh Mi", "description": "Baked salt-and-pepper tofu, pickled daikon and carrots, cucumber, jalapeño, Thai basil, cilantro, sweet chili sauce, vegan mayo, on ciabatta.", "ingredients": ["tofu", "pickled daikon", "carrots", "cucumber", "jalapeño", "Thai basil", "cilantro", "sweet chili sauce", "vegan mayo", "ciabatta"], "ingredients_complete": true, "allergens": ["soybeans", "wheat", "sesame"], "allergens_complete": true, "dietary_labels": ["vegan"], "nutrition": {"calories": 670, "protein_g": 22}, "source_url": "https://www.mendocinofarms.com/menu"}
+    ],
+    "build_your_own": [],
+    "allergy_note": "Listed allergens are from the published item details; confirm current recipe and kitchen cross-contact directly with the restaurant."
+  },
+  {
+    "id": "pkg-park-place", "name": "Panini Kabob Grill (Park Place)", "address": "3041 Michelson Dr, Irvine, CA 92612", "latitude": 33.67144, "longitude": -117.84566, "coordinates_source_url": "https://www.ochealthinfo.com/sites/healthcare/files/2024-06/Food%20Establishments.pdf", "source_url": "https://paninikabobgrill.com/locations/irvine-park-place/", "last_verified": "2026-11-21",
+    "menu_items": [
+      {"name": "Green Lentil Soup", "description": "Organic lentils, tomatoes, garlic, carrots, onion, parsley and mint in vegetable broth.", "ingredients": ["lentils", "tomatoes", "garlic", "carrots", "onion", "parsley", "mint", "vegetable broth"], "ingredients_complete": true, "allergens": ["wheat", "soy"], "allergens_complete": true, "dietary_labels": ["vegan"], "nutrition": null, "source_url": "https://paninikabobgrill.com/menu/"},
+      {"name": "Romaine Avocado Salad", "description": "Romaine hearts, avocado, cucumber, Roma tomatoes and lemon vinaigrette.", "ingredients": ["romaine", "avocado", "cucumber", "tomatoes", "lemon vinaigrette"], "ingredients_complete": false, "allergens": ["wheat"], "allergens_complete": true, "dietary_labels": ["vegetarian"], "nutrition": null, "source_url": "https://paninikabobgrill.com/menu/"},
+      {"name": "Chicken Shish Kabob", "description": "Charbroiled chicken tenders with grilled vegetables.", "ingredients": ["chicken", "grilled vegetables"], "ingredients_complete": true, "allergens": [], "allergens_complete": true, "dietary_labels": [], "nutrition": null, "source_url": "https://paninikabobgrill.com/menu/"}
+    ],
+    "build_your_own": [],
+    "allergy_note": "PKG warns that food prepared in its kitchen may contain peanuts and other allergens; confirm cross-contact practices before ordering."
+  },
+  {
+    "id": "chipotle-woodbury", "name": "Chipotle Mexican Grill (Woodbury)", "address": "6424 Irvine Blvd, Irvine, CA 92620", "latitude": 33.69808, "longitude": -117.73775, "coordinates_source_url": "https://www.ochealthinfo.com/sites/healthcare/files/2024-06/Food%20Establishments.pdf", "source_url": "https://locations.chipotle.com/ca/irvine/6424-irvine-blvd", "last_verified": "2026-11-21",
+    "menu_items": [],
+    "build_your_own": [
+      {"group": "Protein choices", "options": [
+        {"name": "Chicken", "ingredients": ["chicken"], "ingredients_complete": true, "allergens": [], "allergens_complete": true, "source_url": "https://www.chipotle.com/allergens"},
+        {"name": "Carnitas", "ingredients": ["pork"], "ingredients_complete": true, "allergens": [], "allergens_complete": true, "source_url": "https://www.chipotle.com/allergens"},
+        {"name": "Steak", "ingredients": ["beef"], "screened_restrictions": ["chicken", "pork"], "screened_allergens": ["peanuts"], "ingredients_complete": false, "allergens": [], "allergens_complete": false, "source_url": "https://www.chipotle.com/allergens"},
+        {"name": "Barbacoa", "ingredients": ["beef"], "screened_restrictions": ["chicken", "pork"], "screened_allergens": ["peanuts"], "ingredients_complete": false, "allergens": [], "allergens_complete": false, "source_url": "https://www.chipotle.com/allergens"},
+        {"name": "Sofritas", "ingredients": ["tofu"], "screened_restrictions": ["chicken", "pork"], "screened_allergens": ["peanuts"], "ingredients_complete": false, "allergens": [], "allergens_complete": false, "source_url": "https://www.chipotle.com/allergens"}
+      ]},
+      {"group": "Other bowl components", "options": [
+        {"name": "White rice", "ingredients": ["rice"], "screened_restrictions": ["chicken", "pork"], "screened_allergens": ["peanuts"], "ingredients_complete": false, "allergens": [], "allergens_complete": false, "source_url": "https://www.chipotle.com/allergens"},
+        {"name": "Brown rice", "ingredients": ["rice"], "screened_restrictions": ["chicken", "pork"], "screened_allergens": ["peanuts"], "ingredients_complete": false, "allergens": [], "allergens_complete": false, "source_url": "https://www.chipotle.com/allergens"},
+        {"name": "Black beans", "ingredients": ["beans"], "screened_restrictions": ["chicken", "pork"], "screened_allergens": ["peanuts"], "ingredients_complete": false, "allergens": [], "allergens_complete": false, "source_url": "https://www.chipotle.com/allergens"},
+        {"name": "Pinto beans", "ingredients": ["beans"], "screened_restrictions": ["chicken", "pork"], "screened_allergens": ["peanuts"], "ingredients_complete": false, "allergens": [], "allergens_complete": false, "source_url": "https://www.chipotle.com/allergens"},
+        {"name": "Fajita vegetables", "ingredients": ["vegetables"], "screened_restrictions": ["chicken", "pork"], "screened_allergens": ["peanuts"], "ingredients_complete": false, "allergens": [], "allergens_complete": false, "source_url": "https://www.chipotle.com/allergens"},
+        {"name": "Tomato salsa", "ingredients": ["tomatoes", "salsa"], "screened_restrictions": ["chicken", "pork"], "screened_allergens": ["peanuts"], "ingredients_complete": false, "allergens": [], "allergens_complete": false, "source_url": "https://www.chipotle.com/allergens"},
+        {"name": "Roasted chili-corn salsa", "ingredients": ["corn", "salsa"], "screened_restrictions": ["chicken", "pork"], "screened_allergens": ["peanuts"], "ingredients_complete": false, "allergens": [], "allergens_complete": false, "source_url": "https://www.chipotle.com/allergens"},
+        {"name": "Tomatillo-green chili salsa", "ingredients": ["tomatillo", "salsa"], "screened_restrictions": ["chicken", "pork"], "screened_allergens": ["peanuts"], "ingredients_complete": false, "allergens": [], "allergens_complete": false, "source_url": "https://www.chipotle.com/allergens"},
+        {"name": "Tomatillo-red chili salsa", "ingredients": ["tomatillo", "salsa"], "screened_restrictions": ["chicken", "pork"], "screened_allergens": ["peanuts"], "ingredients_complete": false, "allergens": [], "allergens_complete": false, "source_url": "https://www.chipotle.com/allergens"},
+        {"name": "Romaine lettuce", "ingredients": ["lettuce"], "screened_restrictions": ["chicken", "pork"], "screened_allergens": ["peanuts"], "ingredients_complete": false, "allergens": [], "allergens_complete": false, "source_url": "https://www.chipotle.com/allergens"},
+        {"name": "Cheese", "ingredients": ["cheese", "milk"], "screened_restrictions": ["chicken", "pork"], "screened_allergens": ["peanuts"], "ingredients_complete": false, "allergens": [], "allergens_complete": false, "source_url": "https://www.chipotle.com/allergens"},
+        {"name": "Queso", "ingredients": ["queso", "milk"], "screened_restrictions": ["chicken", "pork"], "screened_allergens": ["peanuts"], "ingredients_complete": false, "allergens": [], "allergens_complete": false, "source_url": "https://www.chipotle.com/allergens"},
+        {"name": "Sour cream", "ingredients": ["sour cream", "milk"], "screened_restrictions": ["chicken", "pork"], "screened_allergens": ["peanuts"], "ingredients_complete": false, "allergens": [], "allergens_complete": false, "source_url": "https://www.chipotle.com/allergens"},
+        {"name": "Guacamole", "ingredients": ["avocado"], "screened_restrictions": ["chicken", "pork"], "screened_allergens": ["peanuts"], "ingredients_complete": false, "allergens": [], "allergens_complete": false, "source_url": "https://www.chipotle.com/allergens"}
+      ]}
+    ],
+    "allergy_note": "Chipotle says peanuts are not used as an ingredient, but shared preparation can cause contact and complete absence is not guaranteed."
+  },
+  {
+    "id": "chipotle-spectrum", "name": "Chipotle Mexican Grill (Irvine Spectrum)", "address": "731 Spectrum Center Dr, Irvine, CA 92618", "latitude": 33.65054, "longitude": -117.74626, "coordinates_source_url": "https://www.ochealthinfo.com/sites/healthcare/files/2024-06/Food%20Establishments.pdf", "source_url": "https://locations.chipotle.com/ca/irvine/731-spectrum-center-dr", "last_verified": "2026-11-21",
+    "menu_items": [],
+    "build_your_own": [
+      {"group": "Protein choices", "options": [
+        {"name": "Chicken", "ingredients": ["chicken"], "ingredients_complete": true, "allergens": [], "allergens_complete": true, "source_url": "https://www.chipotle.com/allergens"},
+        {"name": "Carnitas", "ingredients": ["pork"], "ingredients_complete": true, "allergens": [], "allergens_complete": true, "source_url": "https://www.chipotle.com/allergens"},
+        {"name": "Steak", "ingredients": ["beef"], "screened_restrictions": ["chicken", "pork"], "screened_allergens": ["peanuts"], "ingredients_complete": false, "allergens": [], "allergens_complete": false, "source_url": "https://www.chipotle.com/allergens"},
+        {"name": "Barbacoa", "ingredients": ["beef"], "screened_restrictions": ["chicken", "pork"], "screened_allergens": ["peanuts"], "ingredients_complete": false, "allergens": [], "allergens_complete": false, "source_url": "https://www.chipotle.com/allergens"},
+        {"name": "Sofritas", "ingredients": ["tofu"], "screened_restrictions": ["chicken", "pork"], "screened_allergens": ["peanuts"], "ingredients_complete": false, "allergens": [], "allergens_complete": false, "source_url": "https://www.chipotle.com/allergens"}
+      ]},
+      {"group": "Other bowl components", "options": [
+        {"name": "White rice", "ingredients": ["rice"], "screened_restrictions": ["chicken", "pork"], "screened_allergens": ["peanuts"], "ingredients_complete": false, "allergens": [], "allergens_complete": false, "source_url": "https://www.chipotle.com/allergens"},
+        {"name": "Brown rice", "ingredients": ["rice"], "screened_restrictions": ["chicken", "pork"], "screened_allergens": ["peanuts"], "ingredients_complete": false, "allergens": [], "allergens_complete": false, "source_url": "https://www.chipotle.com/allergens"},
+        {"name": "Black beans", "ingredients": ["beans"], "screened_restrictions": ["chicken", "pork"], "screened_allergens": ["peanuts"], "ingredients_complete": false, "allergens": [], "allergens_complete": false, "source_url": "https://www.chipotle.com/allergens"},
+        {"name": "Pinto beans", "ingredients": ["beans"], "screened_restrictions": ["chicken", "pork"], "screened_allergens": ["peanuts"], "ingredients_complete": false, "allergens": [], "allergens_complete": false, "source_url": "https://www.chipotle.com/allergens"},
+        {"name": "Fajita vegetables", "ingredients": ["vegetables"], "screened_restrictions": ["chicken", "pork"], "screened_allergens": ["peanuts"], "ingredients_complete": false, "allergens": [], "allergens_complete": false, "source_url": "https://www.chipotle.com/allergens"},
+        {"name": "Tomato salsa", "ingredients": ["tomatoes", "salsa"], "screened_restrictions": ["chicken", "pork"], "screened_allergens": ["peanuts"], "ingredients_complete": false, "allergens": [], "allergens_complete": false, "source_url": "https://www.chipotle.com/allergens"},
+        {"name": "Roasted chili-corn salsa", "ingredients": ["corn", "salsa"], "screened_restrictions": ["chicken", "pork"], "screened_allergens": ["peanuts"], "ingredients_complete": false, "allergens": [], "allergens_complete": false, "source_url": "https://www.chipotle.com/allergens"},
+        {"name": "Tomatillo-green chili salsa", "ingredients": ["tomatillo", "salsa"], "screened_restrictions": ["chicken", "pork"], "screened_allergens": ["peanuts"], "ingredients_complete": false, "allergens": [], "allergens_complete": false, "source_url": "https://www.chipotle.com/allergens"},
+        {"name": "Tomatillo-red chili salsa", "ingredients": ["tomatillo", "salsa"], "screened_restrictions": ["chicken", "pork"], "screened_allergens": ["peanuts"], "ingredients_complete": false, "allergens": [], "allergens_complete": false, "source_url": "https://www.chipotle.com/allergens"},
+        {"name": "Romaine lettuce", "ingredients": ["lettuce"], "screened_restrictions": ["chicken", "pork"], "screened_allergens": ["peanuts"], "ingredients_complete": false, "allergens": [], "allergens_complete": false, "source_url": "https://www.chipotle.com/allergens"},
+        {"name": "Cheese", "ingredients": ["cheese", "milk"], "screened_restrictions": ["chicken", "pork"], "screened_allergens": ["peanuts"], "ingredients_complete": false, "allergens": [], "allergens_complete": false, "source_url": "https://www.chipotle.com/allergens"},
+        {"name": "Queso", "ingredients": ["queso", "milk"], "screened_restrictions": ["chicken", "pork"], "screened_allergens": ["peanuts"], "ingredients_complete": false, "allergens": [], "allergens_complete": false, "source_url": "https://www.chipotle.com/allergens"},
+        {"name": "Sour cream", "ingredients": ["sour cream", "milk"], "screened_restrictions": ["chicken", "pork"], "screened_allergens": ["peanuts"], "ingredients_complete": false, "allergens": [], "allergens_complete": false, "source_url": "https://www.chipotle.com/allergens"},
+        {"name": "Guacamole", "ingredients": ["avocado"], "screened_restrictions": ["chicken", "pork"], "screened_allergens": ["peanuts"], "ingredients_complete": false, "allergens": [], "allergens_complete": false, "source_url": "https://www.chipotle.com/allergens"}
+      ]}
+    ],
+    "allergy_note": "Chipotle says peanuts are not used as an ingredient, but shared preparation can cause contact and complete absence is not guaranteed."
+  }
+]

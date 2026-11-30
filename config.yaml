@@ -1,0 +1,23 @@
+app:
+  demo_location: Irvine, California
+  default_latitude: 33.6846
+  default_longitude: -117.8265
+llm:
+  provider: ollama
+  model: llama3.1
+  temperature: 0
+  base_url: http://localhost:11434
+  enabled: false
+embeddings:
+  provider: ollama
+  model: nomic-embed-text
+  enabled: false
+vector_store:
+  provider: local_keyword
+  persist_directory: .chroma
+retrieval:
+  chunk_size: 900
+  chunk_overlap: 150
+  top_k: 6
+document_processing:
+  supported_formats: [pdf, docx, txt]
