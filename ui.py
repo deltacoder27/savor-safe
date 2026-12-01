@@ -30,20 +30,20 @@ html, body, [class*="css"] { font-family:Inter,-apple-system,BlinkMacSystemFont,
 header[data-testid="stHeader"] { background:transparent; }
 div[data-testid="stToolbar"] { display:none; }
 .brandbar { display:flex; align-items:center; justify-content:space-between; border-bottom:1px solid var(--line); padding:4px 0 18px; margin-bottom:30px; }
-.brand { display:flex; align-items:center; gap:11px; font:800 18px Manrope,sans-serif; letter-spacing:-.04em; }
+.brand { display:flex; align-items:center; gap:11px; color:var(--ink); font:800 18px Manrope,sans-serif; letter-spacing:-.04em; }
 .brandmark { display:flex; align-items:center; justify-content:center; width:34px; height:34px; border-radius:12px; color:#fff; background:var(--green); font-size:17px; }
 .brandmeta { color:var(--muted); font-size:12px; }
 .eyebrow { color:var(--green); text-transform:uppercase; font-size:11px; font-weight:700; letter-spacing:.14em; }
 .hero-title { font:800 clamp(32px,4vw,48px)/1.08 Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; letter-spacing:-.055em; margin:9px 0 12px; color:var(--ink); }
 .hero-copy { color:var(--muted); font-size:16px; max-width:720px; line-height:1.6; margin-bottom:24px; }
 .hero-chip { display:inline-flex; align-items:center; border:1px solid #dce8df; border-radius:999px; background:#f0f6f1; color:#28684f; padding:7px 11px; font-size:11px; font-weight:700; letter-spacing:.08em; }
-.section-title { font:750 21px Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; letter-spacing:-.035em; margin:4px 0 3px; }
+.section-title { color:var(--ink); font:750 21px Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; letter-spacing:-.035em; margin:4px 0 3px; }
 .section-copy { color:var(--muted); font-size:13px; margin:0 0 16px; }
 .panel { background:#fff; border:1px solid var(--line); border-radius:18px; padding:20px; box-shadow:0 6px 24px rgba(31,55,42,.035); }
 div[data-testid="stVerticalBlockBorderWrapper"] { background:#fff; border:1px solid var(--line); border-radius:18px; padding:18px; box-shadow:0 6px 24px rgba(31,55,42,.035); }
 .stat { padding:13px 15px; border:1px solid var(--line); border-radius:14px; background:#fff; height:100%; }
 .stat-label { color:var(--muted); font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.09em; }
-.stat-value { font:750 21px Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; margin-top:5px; letter-spacing:-.04em; }
+.stat-value { color:var(--ink); font:750 21px Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; margin-top:5px; letter-spacing:-.04em; }
 .restaurant-card { background:#fff; border:1px solid var(--line); border-radius:18px; padding:20px; margin:0 0 14px; box-shadow:0 7px 25px rgba(31,55,42,.035); }
 .restaurant-top { display:flex; justify-content:space-between; gap:20px; align-items:flex-start; }
 .restaurant-name { font:750 19px Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; letter-spacing:-.035em; margin:0 0 4px; }
@@ -60,7 +60,9 @@ div[data-testid="stVerticalBlockBorderWrapper"] { background:#fff; border:1px so
 .warning { color:#6f5b37; background:#fcf7eb; border:1px solid #f0e5c9; padding:11px 13px; border-radius:12px; font-size:12px; line-height:1.5; }
 .empty { color:var(--muted); border:1px dashed #d9e1da; border-radius:12px; padding:14px; font-size:13px; }
 div.stButton > button { border-radius:10px; font-weight:700; }
-div[data-testid="stSelectbox"] label, div[data-testid="stSlider"] label, div[data-testid="stTextInput"] label { font-size:12px; font-weight:700; color:#34453c; }
+div[data-testid="stSelectbox"] label, div[data-testid="stSlider"] label, div[data-testid="stTextInput"] label, div[data-testid="stCheckbox"] label { font-size:12px; font-weight:700; color:#34453c !important; }
+div[data-testid="stTextInput"] input { color:#16251f !important; background:#ffffff !important; border-color:#cbd6ce !important; }
+div[data-testid="stExpander"] summary, div[data-testid="stExpander"] summary p { color:#34453c !important; }
 @media(max-width:700px) { .brandmeta { display:none; } .panel { padding:15px; } .restaurant-card { padding:16px; } }
 </style>
 """, unsafe_allow_html=True)
